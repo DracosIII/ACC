@@ -25,7 +25,7 @@
     "express-rate-limit": "^8.7.5"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vitejs/plugin-react": "^6.3.0",
     "concurrently": "^10.0.7",
     "typescript": "~7.0.2",
